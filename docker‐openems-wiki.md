@@ -5,8 +5,7 @@ For released documentation, see energy-iot/docs repository.  This wiki reflects 
 # Technical Roadmap
 ## Containerization
 ## Secure Networking
-https://confluence-connect.gliffy.net/embed/image/17bfdd4a-8d65-43ab-a1e4-84021602e4e5.png?utm_medium=live&utm_source=custom
-
+![Network Diagram - Cloud to site using OpenVPN](https://confluence-connect.gliffy.net/embed/image/17bfdd4a-8d65-43ab-a1e4-84021602e4e5.png?utm_medium=live&utm_source=custom)
 # Current Status
 ## Dependency OSS Software versions under test
 1. OpenEMS
