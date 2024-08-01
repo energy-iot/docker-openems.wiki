@@ -10,9 +10,11 @@ For released documentation, see energy-iot/docs repository.  This wiki reflects 
 # Current Status
 ## Dependency OSS Software versions under test
 1. OpenEMS
-1. Odoo
+1. Odoo 16.0
 1. OpenVPN
 1. InfluxDB
+1. OpenPLC 
+1. Postgres 15
 ## AWS Service
 ### EC2 backups
 
