@@ -4,7 +4,7 @@ Start Postgres, version 15 via docker
 
 `$ docker run -d -e POSTGRES_USER=odoo -e POSTGRES_PASSWORD=odoo -e POSTGRES_DB=postgres --name db postgres:15`
 
-Run from directory containing docker-compose.yml file, i.e .docker-odoo/16.0
+Run from directory containing docker-compose.yml file, i.e [.docker-odoo/16.0](.docker-odoo/16.0)
 
 `docker-compose up -d`
 
